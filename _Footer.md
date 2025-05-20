@@ -1,0 +1,1 @@
+*DAPE is an acronym for Discrete ActivityPub Environment.*
